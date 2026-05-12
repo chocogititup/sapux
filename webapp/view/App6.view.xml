@@ -1,0 +1,25 @@
+<mvc:View
+    controllerName="demo.first.project1.controller.App6"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <VBox class="sapUiSmallMargin" width="20rem">
+
+        <Title text="Email Validation" class="sapUiSmallMarginBottom"/>
+
+        <Input
+            id="emailInput"
+            value="{/email}"
+            liveChange="onLiveChange"
+            placeholder="Enter email address" />
+
+        <Title text="Number Only Input" class="sapUiSmallMarginBottom"/>
+
+        <Input
+            id="numberInput"
+            value="{/number}"
+            liveChange="onLiveChangeNumber"
+            placeholder="Enter numbers only" />
+
+    </VBox>
+</mvc:View>

@@ -1,0 +1,84 @@
+<mvc:View
+    controllerName="demo.first.project1.controller.App9"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.ui.layout.form">
+    <App>
+    <Page title="User Registration Form">
+
+        <content>
+
+            <f:SimpleForm
+                editable="true"
+                layout="ResponsiveGridLayout">
+
+                <f:content>
+
+                    <Label text="Name" />
+                    <Input id="idName" />
+
+                    <Label text="Surname" />
+                    <Input id="idSurname" />
+
+                    <Label text="Mobile Number" />
+                    <Input id="idMobile" type="Number" />
+
+                    <Label text="Email ID" />
+                    <Input id="idEmail" type="Email" />
+
+                    <Label text="Address" />
+                    <TextArea id="idAddress" rows="3" />
+
+                    <Label text="Gender" />
+                    <RadioButtonGroup id="idGender">
+                        <buttons>
+                            <RadioButton text="Male" />
+                            <RadioButton text="Female" />
+                        </buttons>
+                    </RadioButtonGroup>
+
+                    <Label text="Country" />
+                    <Select id="idCountry">
+                        <items>
+                            <core:Item
+                                xmlns:core="sap.ui.core"
+                                key=""
+                                text="Select Country" />
+
+                            <core:Item
+                                xmlns:core="sap.ui.core"
+                                key="India"
+                                text="India" />
+
+                            <core:Item
+                                xmlns:core="sap.ui.core"
+                                key="USA"
+                                text="USA" />
+
+                            <core:Item
+                                xmlns:core="sap.ui.core"
+                                key="UK"
+                                text="UK" />
+
+                            <core:Item
+                                xmlns:core="sap.ui.core"
+                                key="Canada"
+                                text="Canada" />
+                        </items>
+                    </Select>
+
+                    <Button
+                        text="Submit"
+                        type="Emphasized"
+                        press="onSubmit" />
+
+                </f:content>
+
+            </f:SimpleForm>
+
+        </content>
+
+    </Page>
+    </App>
+
+</mvc:View>

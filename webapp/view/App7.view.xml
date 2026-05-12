@@ -1,0 +1,35 @@
+<mvc:View
+    controllerName="demo.first.project1.controller.App7"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <App>
+    <Page title="Busy Indicator on Button Click">
+        <content>
+            <VBox class="sapUiSmallMargin">
+
+
+                <Button
+                    id="busyBtn"
+                    text="Submit"
+                    press=".onPressBusyButton" />
+
+            </VBox>
+        </content>
+    </Page>
+    </App>
+    <App>
+    <Page title="Copy Text to Clipboard">
+        <content>
+            <VBox class="sapUiSmallMargin">
+                <Input
+                    id="inputText"
+                    placeholder="Enter text to copy" />
+
+                <Button
+                    text="Copy"
+                    press=".onCopyText" />
+            </VBox>
+        </content>
+    </Page>
+    </App>
+</mvc:View>
